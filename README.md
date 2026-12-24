@@ -37,7 +37,7 @@ between the two languages.
 
 ## Prerequisites
 
-Libffi with CMake Support relies on an installation of [Lua with CMake Support](https://github.com/KritzelKratzel/lua#readme). The same toolchain which has been used with *Lua with CMake Support* is required. Technically, libffi does not depend on Lua, but uses the same installation directory structure.
+Libffi with CMake Support relies on an installation of [Lua with CMake Support](https://github.com/OneLuaPro/lua#readme). The same toolchain which has been used with *Lua with CMake Support* is required. Technically, libffi does not depend on Lua, but uses the same installation directory structure.
 
 ## Windows x86 Architecture
 
